@@ -1,0 +1,5 @@
+python_version = "3.12"
+search_path = [".", "C:/Users/ALI REHAN ARSHAD/Desktop/backend/agent/browser_agent"]
+site_package_path = ["C:/Users/ALI REHAN ARSHAD/Desktop/backend/agent/browser_agent/.venv/Lib/site-packages"]
+project_includes = ["service.py", "browser_use"]
+project_excludes = [".venv"]

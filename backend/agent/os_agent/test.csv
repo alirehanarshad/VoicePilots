@@ -1,0 +1,101 @@
+TransactionID,Date,TimeOfDay,TotalBill,TipAmount,TipPercentage,Gender,Smoker,PartySize,PaymentMethod,FeedbackScore
+TXN-0001,2023-03-02,Lunch,23.74,3.47,14.6,Female,No,3,Gift Card,1
+TXN-0002,2023-12-06,Dinner,119.58,13.85,11.6,Male,Yes,4,Cash,3
+TXN-0003,2023-04-11,Lunch,41.76,7.65,18.3,Male,Yes,6,Credit Card,2
+TXN-0004,2023-05-20,Dinner,129.66,25.66,19.8,Male,No,5,Gift Card,2
+TXN-0005,2023-01-31,Lunch,139.5,28.79,20.6,Female,No,4,Cash,5
+TXN-0006,2023-10-19,Dinner,132.13,28.37,21.5,Male,Yes,3,Gift Card,2
+TXN-0007,2023-01-14,Dinner,24.92,5.04,20.2,Female,Yes,1,Mobile App,1
+TXN-0008,2023-12-03,Dinner,51.28,11.35,22.1,Female,Yes,3,Cash,4
+TXN-0009,2023-06-19,Dinner,148.09,31.32,21.2,Male,No,7,Mobile App,2
+TXN-0010,2023-09-20,Dinner,46.31,6.91,14.9,Female,Yes,3,Cash,3
+TXN-0011,2023-02-27,Dinner,147.9,27.62,18.7,Female,No,3,Mobile App,2
+TXN-0012,2023-06-16,Lunch,113.22,12.36,10.9,Female,Yes,5,Gift Card,4
+TXN-0013,2023-01-23,Dinner,82.63,18.13,21.9,Female,Yes,7,Mobile App,1
+TXN-0014,2023-12-17,Dinner,97.66,10.14,10.4,Male,No,7,Gift Card,3
+TXN-0015,2023-09-23,Lunch,108.08,25.65,23.7,Female,Yes,2,Mobile App,3
+TXN-0016,2023-02-17,Dinner,94.39,14.48,15.3,Female,Yes,3,Cash,1
+TXN-0017,2023-07-05,Lunch,85.79,9.87,11.5,Female,Yes,5,Mobile App,2
+TXN-0018,2023-08-22,Dinner,18.76,4.38,23.3,Male,No,1,Gift Card,4
+TXN-0019,2023-10-17,Lunch,70.97,12.29,17.3,Female,Yes,8,Gift Card,5
+TXN-0020,2023-03-05,Dinner,117.07,13.14,11.2,Female,Yes,6,Mobile App,5
+TXN-0021,2023-03-12,Lunch,105.38,17.99,17.1,Male,Yes,7,Gift Card,4
+TXN-0022,2023-12-07,Lunch,136.73,14.41,10.5,Male,No,3,Mobile App,5
+TXN-0023,2023-06-18,Dinner,130.03,25.87,19.9,Female,Yes,4,Mobile App,1
+TXN-0024,2023-11-18,Dinner,56.74,13.44,23.7,Male,No,2,Mobile App,3
+TXN-0025,2023-03-06,Lunch,88.95,13.74,15.4,Male,No,1,Credit Card,2
+TXN-0026,2023-08-07,Dinner,19.64,4.23,21.6,Male,No,8,Gift Card,1
+TXN-0027,2023-12-11,Lunch,129.57,19.23,14.8,Male,No,5,Gift Card,3
+TXN-0028,2023-11-25,Lunch,115.82,11.7,10.1,Female,No,7,Mobile App,3
+TXN-0029,2023-09-14,Dinner,103.64,11.89,11.5,Male,No,8,Mobile App,1
+TXN-0030,2023-11-24,Dinner,129.55,13.76,10.6,Female,Yes,7,Gift Card,3
+TXN-0031,2023-07-21,Dinner,106.27,26.36,24.8,Male,No,7,Gift Card,4
+TXN-0032,2023-06-11,Dinner,65.92,7.02,10.6,Female,No,3,Credit Card,3
+TXN-0033,2023-03-31,Dinner,97.98,19.19,19.6,Male,No,8,Cash,4
+TXN-0034,2023-05-26,Lunch,27.18,3.59,13.2,Male,Yes,8,Cash,3
+TXN-0035,2023-12-07,Lunch,135.01,28.81,21.3,Female,No,2,Mobile App,3
+TXN-0036,2023-10-11,Lunch,109.64,23.28,21.2,Male,No,2,Mobile App,4
+TXN-0037,2023-07-06,Dinner,148.67,32.28,21.7,Female,Yes,2,Cash,5
+TXN-0038,2023-03-14,Lunch,46.51,11.08,23.8,Male,No,3,Gift Card,2
+TXN-0039,2023-03-09,Lunch,138.73,26.0,18.7,Female,Yes,8,Credit Card,4
+TXN-0040,2023-06-01,Dinner,35.31,8.0,22.7,Male,Yes,7,Credit Card,4
+TXN-0041,2023-11-26,Lunch,87.13,18.79,21.6,Male,No,2,Credit Card,2
+TXN-0042,2023-01-29,Lunch,146.32,20.29,13.9,Female,No,6,Gift Card,4
+TXN-0043,2023-02-15,Dinner,92.74,18.62,20.1,Female,No,1,Credit Card,4
+TXN-0044,2023-03-05,Lunch,44.69,4.87,10.9,Male,No,1,Gift Card,3
+TXN-0045,2023-07-31,Dinner,84.93,19.56,23.0,Female,No,8,Cash,2
+TXN-0046,2023-08-19,Lunch,14.56,2.36,16.2,Male,No,1,Credit Card,2
+TXN-0047,2023-05-24,Dinner,62.94,7.48,11.9,Female,Yes,8,Credit Card,2
+TXN-0048,2023-07-12,Dinner,31.77,6.27,19.7,Female,Yes,7,Credit Card,5
+TXN-0049,2023-09-28,Dinner,145.48,35.43,24.4,Male,Yes,1,Cash,4
+TXN-0050,2023-10-25,Lunch,137.16,20.01,14.6,Male,No,8,Credit Card,5
+TXN-0051,2023-03-02,Dinner,71.37,16.71,23.4,Female,No,2,Cash,1
+TXN-0052,2023-07-30,Lunch,18.86,4.57,24.2,Male,Yes,8,Mobile App,3
+TXN-0053,2023-06-23,Dinner,148.36,24.17,16.3,Male,Yes,6,Cash,5
+TXN-0054,2023-01-03,Lunch,114.42,13.95,12.2,Male,Yes,1,Gift Card,3
+TXN-0055,2023-02-21,Lunch,39.0,6.75,17.3,Female,No,4,Credit Card,5
+TXN-0056,2023-05-29,Lunch,25.28,5.24,20.7,Female,Yes,3,Credit Card,1
+TXN-0057,2023-04-01,Lunch,106.36,20.93,19.7,Female,Yes,4,Credit Card,1
+TXN-0058,2023-04-26,Dinner,78.1,15.13,19.4,Male,No,6,Gift Card,3
+TXN-0059,2023-08-01,Dinner,148.85,24.32,16.3,Female,No,2,Mobile App,2
+TXN-0060,2023-09-12,Lunch,87.79,12.36,14.1,Male,Yes,7,Gift Card,1
+TXN-0061,2023-09-16,Dinner,103.86,22.71,21.9,Female,Yes,1,Gift Card,2
+TXN-0062,2023-03-15,Lunch,78.02,12.45,16.0,Male,Yes,4,Cash,5
+TXN-0063,2023-01-05,Dinner,62.8,14.71,23.4,Female,Yes,5,Credit Card,3
+TXN-0064,2023-06-15,Dinner,101.95,14.62,14.3,Female,No,8,Cash,4
+TXN-0065,2023-01-06,Dinner,29.21,5.57,19.1,Female,Yes,2,Mobile App,3
+TXN-0066,2023-04-25,Lunch,90.67,21.37,23.6,Male,Yes,1,Cash,5
+TXN-0067,2023-08-06,Lunch,89.47,21.34,23.8,Male,No,8,Mobile App,2
+TXN-0068,2023-02-10,Dinner,104.14,17.7,17.0,Male,Yes,2,Cash,2
+TXN-0069,2023-05-09,Lunch,128.76,25.63,19.9,Male,No,7,Credit Card,4
+TXN-0070,2023-07-02,Lunch,119.7,18.26,15.3,Male,No,3,Cash,1
+TXN-0071,2023-11-25,Lunch,70.52,8.27,11.7,Male,No,5,Mobile App,2
+TXN-0072,2023-07-15,Lunch,39.01,8.34,21.4,Male,Yes,4,Mobile App,5
+TXN-0073,2023-05-24,Dinner,121.23,26.04,21.5,Male,Yes,4,Gift Card,3
+TXN-0074,2023-03-15,Lunch,87.29,13.52,15.5,Female,Yes,7,Cash,2
+TXN-0075,2023-08-28,Dinner,130.88,27.73,21.2,Female,No,6,Cash,1
+TXN-0076,2023-07-27,Dinner,67.0,12.23,18.3,Female,No,4,Cash,5
+TXN-0077,2023-01-23,Dinner,51.98,12.42,23.9,Male,No,8,Mobile App,3
+TXN-0078,2023-03-17,Dinner,94.05,9.92,10.5,Male,No,8,Cash,5
+TXN-0079,2023-03-04,Dinner,135.52,23.7,17.5,Male,Yes,3,Mobile App,2
+TXN-0080,2023-05-31,Lunch,146.74,31.55,21.5,Male,No,1,Gift Card,1
+TXN-0081,2023-10-10,Lunch,87.21,16.28,18.7,Female,Yes,4,Cash,2
+TXN-0082,2023-01-16,Dinner,110.07,23.98,21.8,Male,No,3,Credit Card,3
+TXN-0083,2023-08-20,Dinner,109.89,27.34,24.9,Female,Yes,7,Gift Card,5
+TXN-0084,2023-06-17,Dinner,11.16,2.06,18.4,Female,Yes,1,Cash,4
+TXN-0085,2023-05-24,Dinner,41.19,9.1,22.1,Male,No,4,Credit Card,5
+TXN-0086,2023-09-08,Lunch,143.94,24.87,17.3,Male,No,2,Cash,5
+TXN-0087,2023-06-24,Lunch,135.0,31.14,23.1,Female,Yes,3,Gift Card,3
+TXN-0088,2023-06-05,Dinner,21.8,2.42,11.1,Male,Yes,3,Cash,4
+TXN-0089,2023-11-06,Lunch,136.17,22.95,16.9,Male,Yes,3,Mobile App,2
+TXN-0090,2023-12-21,Lunch,95.5,15.44,16.2,Male,Yes,3,Credit Card,5
+TXN-0091,2023-03-30,Lunch,47.75,6.7,14.0,Female,No,6,Cash,3
+TXN-0092,2023-11-26,Lunch,91.34,10.92,12.0,Female,No,4,Mobile App,2
+TXN-0093,2023-10-17,Dinner,105.4,10.88,10.3,Female,No,2,Gift Card,4
+TXN-0094,2023-07-19,Dinner,54.71,10.13,18.5,Male,No,8,Gift Card,5
+TXN-0095,2023-10-09,Lunch,141.98,17.58,12.4,Female,Yes,8,Gift Card,4
+TXN-0096,2023-05-31,Dinner,88.55,21.61,24.4,Male,Yes,7,Credit Card,4
+TXN-0097,2023-01-20,Dinner,67.25,16.28,24.2,Female,No,2,Mobile App,5
+TXN-0098,2023-12-20,Dinner,30.27,5.32,17.6,Female,No,7,Mobile App,3
+TXN-0099,2023-04-18,Dinner,149.67,26.45,17.7,Male,No,6,Gift Card,1
+TXN-0100,2023-10-11,Dinner,67.32,11.0,16.3,Female,Yes,8,Credit Card,3
